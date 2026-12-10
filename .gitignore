@@ -1,40 +1,41 @@
-# Gradle files and cache
+# Gradle and Android build output
 .gradle/
+**/build/
 build/
 .kotlin/
-
-# Local configuration files (contains your local SDK path)
-local.properties
-
-# Log and OS Files
-*.log
-.DS_Store
-Thumbs.db
-
-# Android Studio / IntelliJ generated files and folders
-captures/
 .externalNativeBuild/
 .cxx/
-output-metadata.json
-*.iml
-.idea/workspace.xml
-.idea/tasks.xml
-.idea/navigation.xml
-.idea/deploymentTargetDropDown.xml
-.idea/render.experimental.xml
 
-# Built application packages (Generated binaries)
+# Local machine configuration
+local.properties
+*.iml
+.idea/
+
+# Generated Android metadata and reports
+output-metadata.json
+captures/
+*.hprof
+*.log
+
+# Generated packages and signing material
 *.apk
 *.ap_
 *.aab
 *.aar
-
-# Keystore files (NEVER commit your signing keys)
 *.jks
 *.keystore
+google-services.json
 
-# Google Services configuration (Uncomment if you want to keep API keys private)
-# google-services.json
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
 
-# Android Profiling captures
-*.hprof
+# Local test captures and temporary exports
+test-captures/
+lafz-*.png
+lafz-*.jpg
+lafz-*.jpeg
+*.tmp
+*.bak
